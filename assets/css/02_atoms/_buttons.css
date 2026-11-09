@@ -12,6 +12,9 @@
     align-items: center;
     gap: var(--gap-8); 
 }
+.contact-btn:hover {
+    background-color: color-mix(in srgb, var(--color-secondary) 50%, transparent);
+}
 .button-arrow {
     width: 20px; 
     height: 20px; 
@@ -32,6 +35,10 @@
     align-items: center;
     gap: var(--gap-8); 
 }
+.primary-btn:hover {
+    background-color: color-mix(in srgb, var(--color-primary) 50%, transparent);
+    /*border: 1px solid var(--color-primary); */
+}
 .secondary-btn {
     background-color: white; 
     border: 1px solid var(--color-primary-light);
@@ -45,4 +52,7 @@
     display:flex; 
     align-items: center;
     gap: var(--gap-8); 
+}
+.secondary-btn:hover {
+    background-color: var(--color-primary-light); 
 }

@@ -155,3 +155,15 @@
     padding-top: var(--padding-64); 
     padding-bottom: var(--padding-64); 
 }
+
+@media (max-width: 1024px) {
+    .hero-section .image {
+        display: none;
+    }
+    .hero-section .content {
+        width: 100%; 
+    }
+    .about-me-section .content {
+        flex-direction: column;
+    }
+}
