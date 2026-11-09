@@ -14,3 +14,10 @@ body {
     padding-left: var(--padding-64);
     padding-right: var(--padding-64);
 }
+@media (max-width: 768px) {
+    .container {
+        max-width: 100%;
+        padding-left: var(--padding-12);
+        padding-right: var(--padding-12);
+    }
+}
