@@ -11,9 +11,17 @@
     display:flex; 
     align-items: center;
     gap: var(--gap-8); 
+    animation: pulse-gold 3s infinite;
+}
+
+@keyframes pulse-gold {
+    0% { box-shadow: 0 0 0 0 rgba(195, 140, 55, 0.4); }
+    70% { box-shadow: 0 0 0 20px rgba(195, 140, 55, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(195, 140, 55, 0); }
 }
 .contact-btn:hover {
-    background-color: color-mix(in srgb, var(--color-secondary) 50%, transparent);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(195, 140, 55, 0.3);
 }
 .button-arrow {
     width: 20px; 
@@ -54,5 +62,6 @@
     gap: var(--gap-8); 
 }
 .secondary-btn:hover {
-    background-color: var(--color-primary-light); 
+    border: 1px solid var(--color-secondary); 
+    color: var(--color-secondary); 
 }

@@ -25,7 +25,7 @@
     <div class="my-work">
         <?php foreach ($page->children()->listed()->filterBy('intendedTemplate', 'project') as $project): ?>
 
-            <div class="my-work-card">
+            <a href="<?= $project->url() ?>" class="my-work-card">
                 <?php if ($image = $project->cover()->toFile()): ?>
                     <img
                         src="<?= $image->url() ?>"
@@ -37,7 +37,7 @@
                 <p class="project-number">0<?= $project->projectNumber()->html() ?></p>
                 <h3><?= $project->projectTitle()->html() ?></h3>
                 <p class="project-discription"><?= $project->projectDescription()->html() ?></p>
-            </div>
+            </a>
 
         <?php endforeach; ?>
 

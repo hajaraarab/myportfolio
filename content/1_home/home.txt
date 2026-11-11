@@ -2,10 +2,6 @@ Title: Home
 
 ----
 
-icon: home
-
-----
-
 Intro: Hello, I'm Hajar
 
 ----
@@ -53,7 +49,7 @@ Socialstitle: Let's Connect
 
 ----
 
-Heroimage: - file://dqlv8t3c6mahdsad
+Heroimage: - file://bbx3ybuzhxirqnhn
 
 ----
 
@@ -176,6 +172,10 @@ Featuredprojectsicon: - file://qlc6hby8xqb5n4m3
 ----
 
 Featuredprojectstitle: Featured projects
+
+----
+
+Icon: home
 
 ----
 

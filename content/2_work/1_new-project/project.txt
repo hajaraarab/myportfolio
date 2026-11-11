@@ -2,7 +2,7 @@ Title: new project
 
 ----
 
-Projecttitle: project title
+Projecttitle: DeskDeal
 
 ----
 
@@ -10,7 +10,7 @@ Projectcategory: proejct category
 
 ----
 
-Projectdescription: blabla
+Projectdescription: For my bachelor project, I developed DeskDeal, an online marketplace where companies can offer surplus office furniture to startups, giving furniture a second life while promoting sustainability.
 
 ----
 
@@ -22,7 +22,7 @@ Projectyear: 2020
 
 ----
 
-Cover: - file://jr6kzdasltbnb7bt
+Cover: - file://0i3n5fr5cfdbox27
 
 ----
 

@@ -7,16 +7,28 @@
     flex-wrap: wrap;
     padding-left: var(--padding-24); 
     padding-right: var(--padding-24); 
+    padding-bottom: var(--padding-128); 
     gap: var(--gap-32); 
 }
 
 .my-work-card {
     flex: 0 0 calc(50% - 1rem);
+    text-decoration: none;
+    color: inherit; 
 }
-
+.my-work-card:hover {
+    transform: translateY(-6px);
+    background-color: #fcfcf9; /* Een subtiele, warme witte tint */
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
 .my-work-card img{
-    max-height: 50%; 
     width: 100%; 
+    aspect-ratio: 16/9;
     object-fit: cover; 
     border-radius: var(--border-radius-card); 
+    transition: transform 0.4s ease;
+}
+.my-work-card:hover img {
+    transform: scale(1.03);
 }
