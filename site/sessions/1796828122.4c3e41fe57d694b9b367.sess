@@ -1,2 +1,2 @@
-cde60f6b277383fe945996a6c050a9a6648a2b61922514420a15fb1ded265ac6
-a:7:{s:9:"startTime";i:1796820922;s:10:"expiryTime";i:1796828122;s:8:"duration";i:7200;s:7:"timeout";i:1800;s:12:"lastActivity";i:1796822103;s:9:"renewable";b:1;s:4:"data";a:3:{s:10:"kirby.csrf";s:64:"2462f19654328bd02bd70471290a8672a32eae703732d9e58a7bbc5da8e0a3cb";s:12:"kirby.userId";s:8:"e9hiVpeS";s:20:"kirby.loginTimestamp";i:1796820925;}}
+e4f4b3f44de113ed3ea1a47740ac52185a91a27a1a0c2c89d43ae814988206ca
+a:4:{s:9:"startTime";i:1796820922;s:10:"expiryTime";i:1796824770;s:10:"newSession";s:31:"1796831940.93007899fa3644179e8d";s:13:"newSessionKey";s:237:"{"mode":"secretbox","data":"4qFzF7k5jwjVU+qpVkvq2syqgrX6mz5AjNnJ+EiS1oGLnCiImwygtp1BxHq1nkkagJKk0Q9XNo5afr7eRR4V7uTjMQA6kzEKUq8iOfRC8yk=","nonce":"uwFVXYW2BEHBZRPusKAYPsMpoZKB/ygU","salt":"621Nc6hv67bdXdm4PUnzJQ==","limits":[2,67108864]}";}

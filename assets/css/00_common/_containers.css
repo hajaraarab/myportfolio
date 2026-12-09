@@ -16,6 +16,10 @@ body {
     padding-left: var(--padding-64);
     padding-right: var(--padding-64);
 }
+.page-info {
+    padding-top: var(--padding-40); 
+    padding-bottom: var(--padding-40); 
+}
 @media (max-width: 768px) {
     .container {
         max-width: 100%;

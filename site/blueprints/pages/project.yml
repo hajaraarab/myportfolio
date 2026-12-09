@@ -1,40 +1,73 @@
+
 title: Project
-icon: dashboard
 
-columns:
-  - width: 2/3
-    fields:
-      projectInfo:
-        type: headline
-        label: Project information
+options:
+  changeStatus: true
+  changeTemplate: false
+  delete: true
+  duplicate: true
 
-      projectTitle:
-        label: Project title
-        type: text
+tabs:
+  content:
+    label: Content
+    columns:
+      - width: 1/2
+        fields:
+          subtitle:
+            label: Subtitle
+            type: text
+            required: true
 
-      projectCategory:
-        label: Project category
-        type: text
+          subtitleIcon:
+            label: Subtitle Icon
+            type: files
+            max: 1
+            multiple: false
+            uploads:
+              template: files
 
-      projectDescription:
-        label: Project description
-        type: textarea
+          title1:
+            label: First Title
+            type: text
+            required: true
 
-      projectDivider:
-        type: line
+          title_styled:
+            label: Styled Title
+            type: text
+            required: true
 
-  - width: 1/3
-    fields:
-      projectNumber:
-        label: Project number
-        type: number
+          description:
+            label: Description
+            type: textarea
+            size: medium
+            buttons:
+              - bold
+              - italic
+              - link
 
-      projectYear:
-        label: Project year
-        type: number
+      - width: 1/2
+        fields:
+          projectType:
+            label: Project Type
+            type: text
+            placeholder: Web Design
 
-      cover:
-        label: Project cover
-        type: files
-        max: 1
-        multiple: false
+          period:
+            label: Period
+            type: text
+            placeholder: 2025 — 2026
+
+          programme:
+            label: Programme
+            type: text
+            placeholder: vak
+
+          myRole:
+            label: My Role
+            type: tags
+            options:
+              - UI Design
+              - UX Design
+              - Front-end Development
+              - Back-end Development
+              - Database Development

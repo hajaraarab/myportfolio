@@ -92,6 +92,22 @@ p{
     font-weight: var(--font-weight-semibold); 
 }
 
+.project-meta-label {
+    color: var(--color-primary-medium-dark); 
+    font-family: var(--font-body);
+    font-size: 12px;
+    text-transform: uppercase;
+    line-height: 16px;
+    margin: 0; 
+    font-weight: var(--font-weight-regular);
+}
+.project-meta-value {
+    color: var(--color-primary-dark); 
+    font-size: var(--font-size-menu);
+    font-weight: var(--font-weight-medium);
+    margin: 0; 
+}
+
 h1, h2 {
   animation: tracking-in-expand 1.5s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
 }
