@@ -1,7 +1,18 @@
+.footer-content {
+    margin-top: auto;
+    background-color: white;
+    padding-top: 56px; 
+    padding-bottom: 56px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--padding-40); 
+    background-color: var(--color-footer-background); 
+}
 footer {
     width: 100%;
     background-color: #222;
     color: white;
     text-align: center;
-    margin-top: auto;
 }

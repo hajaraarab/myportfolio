@@ -34,9 +34,17 @@
                     >
                 <?php endif; ?>
 
-                <p class="project-number">0<?= $project->projectNumber()->html() ?></p>
-                <h3><?= $project->projectTitle()->html() ?></h3>
-                <p class="project-discription"><?= $project->projectDescription()->html() ?></p>
+                <div class="project-info-container">
+                    <div class="project-info">
+                        <p class="project-number">0<?= $project->projectNumber()->html() ?></p>
+                        <h3><?= $project->projectTitle()->html() ?></h3>
+                        <p class="project-description"><?= $project->projectDescription()->html() ?></p>
+                    </div>
+
+                    <div class="project-arrow">
+                        <img src="<?= url('assets/icons/arrow-angled.svg') ?>" alt="arrow">
+                    </div>
+                </div>
             </a>
 
         <?php endforeach; ?>

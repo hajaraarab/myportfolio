@@ -1,0 +1,2 @@
+193a19653357f08d6edef03ab27b6edf9f04fe73de245476b01455c5c699bc37
+a:7:{s:9:"startTime";i:1795118177;s:10:"expiryTime";i:1795125377;s:8:"duration";i:7200;s:7:"timeout";i:1800;s:12:"lastActivity";i:1795118177;s:9:"renewable";b:1;s:4:"data";a:1:{s:10:"kirby.csrf";s:64:"de07b2ba271e5fec343b22cad22b138975ff2c200d47e4b2d2bafad1a3ebca72";}}

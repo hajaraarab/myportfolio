@@ -15,12 +15,13 @@
     flex: 0 0 calc(50% - 1rem);
     text-decoration: none;
     color: inherit; 
+    overflow: hidden; 
+    display:flex; 
+    flex-direction: column;
+    gap: 20px; 
 }
-.my-work-card:hover {
-    transform: translateY(-6px);
-    background-color: #fcfcf9; /* Een subtiele, warme witte tint */
-    transform: translateY(-6px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+.my-work-card:hover h3{
+    color: var(--color-secondary); 
 }
 .my-work-card img{
     width: 100%; 
@@ -28,7 +29,30 @@
     object-fit: cover; 
     border-radius: var(--border-radius-card); 
     transition: transform 0.4s ease;
+    overflow: hidden; 
 }
 .my-work-card:hover img {
-    transform: scale(1.03);
+    transform: scale(1.1);
+}
+.project-info {
+    display:flex; 
+    flex-direction: column;
+    gap: var(--gap-8); 
+}
+.project-info p, .project-info h3 {
+    margin: 0; 
+    padding: 0; 
+}
+
+.project-info-container {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+}
+.project-arrow img {
+    width: 24px; 
+    height: 24px;
+}
+.my-work-card:hover .project-arrow img {
+    filter: brightness(0) saturate(100%) invert(58%) sepia(43%) saturate(704%) hue-rotate(2deg) brightness(91%) contrast(88%);
 }

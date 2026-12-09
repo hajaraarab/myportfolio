@@ -4,9 +4,19 @@ header {
     align-items: center;
     width: 100%;
 }
+.header-nav ul {
+    flex-direction: row;
+    gap: var(--gap-32);
+}
+.footer-nav ul{
+    flex-direction: column;
+    gap: var(--gap-8); 
+}
+.footer-nav a {
+    color: var(--color-primary-medium-dark) !important; 
+}
 nav ul {
     display:flex; 
-    gap: var(--gap-32);
     text-decoration: none;
     list-style: none; 
     padding: 0; 

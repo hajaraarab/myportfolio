@@ -13,7 +13,7 @@ h2 {
 }
 h3 {
     font-family: var(--font-logo);
-    font-size: var(--font-size-h3); 
+    font-size: 25px; 
     font-weight: var(--font-weight-regular); 
 }
 .subtitle{
@@ -38,6 +38,7 @@ p{
     font-family: var(--font-logo);
     font-size: var(--font-size-logo-text);
     color: var(--color-primary); 
+    margin:0; 
 }
 
 .logo-link{
@@ -77,12 +78,18 @@ p{
     font-weight: var(--font-weight-semibold); 
     letter-spacing: 2.3px;
 }
-.project-discription {
+.project-description {
     font-size: 12px; 
     font-family: var(--font-body); 
     font-weight: var(--font-weight-regular);
     line-height: 16px; 
     color: var(--color-primary-medium-dark); 
+}
+.footer-subtitle {
+    color: black; 
+    font-family: var(--font-body);
+    font-size: var(--font-size-menu); 
+    font-weight: var(--font-weight-semibold); 
 }
 
 h1, h2 {

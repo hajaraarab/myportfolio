@@ -21,7 +21,7 @@
             <a class="logo-link"href="<?= $site->url() ?>">Hajar<br>Aarab</a>
         </div>
 
-        <nav>
+        <nav class="header-nav">
             <ul>
                 <?php foreach ($site->children()->listed() as $item): ?>
                     <li>
