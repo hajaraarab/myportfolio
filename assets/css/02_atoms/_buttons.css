@@ -65,3 +65,18 @@
     border: 1px solid var(--color-secondary); 
     color: var(--color-secondary); 
 }
+
+.socials-btn {
+    background-color: white; 
+    border: 1px solid var(--color-primary-light);
+    border-radius: 100px; 
+    padding: var(--padding-8);
+    display:flex; 
+    align-items: center;
+    justify-content: center;
+    width: fit-content;  
+}
+.socials-btn img {
+    width: 20px; 
+    height: 20px;
+}

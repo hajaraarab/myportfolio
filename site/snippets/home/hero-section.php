@@ -48,6 +48,13 @@
 
             <p class="subtitle dark"><?= $page->socialsTitle()->html() ?></p>
 
+            <div class="socials">
+                <?php foreach ($page->socials()->toStructure() as $social): ?>
+                    <a class="socials-btn" href="<?= $social->link()->toUrl() ?>" target="_blank" rel="noopener noreferrer">
+                        <img src="<?= $social->icon()->toFile()->url() ?>" alt="<?= $social->name()->esc() ?>">
+                    </a>
+                <?php endforeach; ?>
+            </div>
 
         </div>
 

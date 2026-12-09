@@ -61,6 +61,21 @@ columns:
       socialsTitle:
         label: Subtitle for social media links
         type: text
+      
+      socials:
+        label: Social media links
+        type: structure
+        fields:
+          icon:
+            label: Social media icon
+            type: files
+            query: page.files
+            max: 1
+
+          link:
+            label: Social media URL
+            type: link
+            required: true
 
   - width: 2/5
     fields:

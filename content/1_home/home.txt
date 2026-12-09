@@ -49,6 +49,23 @@ Socialstitle: Let's Connect
 
 ----
 
+Socials:
+
+- 
+  icon:
+    - file://ybvfk6wlorqeexk6
+  link: https://www.google.be
+- 
+  icon:
+    - file://nqr2ougt9el6elf7
+  link: https://google.be
+- 
+  icon:
+    - file://tsdkek4tfoq4bheb
+  link: https://google.be
+
+----
+
 Heroimage: - file://bbx3ybuzhxirqnhn
 
 ----
