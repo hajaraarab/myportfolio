@@ -10,11 +10,13 @@ body {
     display: flex;
     flex-direction: column;
 }
-
+html {
+    scroll-behavior: smooth;
+}
 .container {
     max-width: 1600px; 
-    padding-left: var(--padding-64);
-    padding-right: var(--padding-64);
+    padding-left: var(--padding-88, 88px);
+    padding-right: var(--padding-88, 88px);
 }
 .page-info {
     padding-top: var(--padding-40); 

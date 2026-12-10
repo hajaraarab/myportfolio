@@ -6,11 +6,18 @@ options:
   changeTemplate: false
   delete: true
   duplicate: true
+  changeSlug: true
 
 tabs:
   content:
     label: Content
     columns:
+      - width: 1
+        fields:
+          titleSection:
+            type: headline
+            label: Project Header
+
       - width: 1/2
         fields:
           subtitle:
@@ -35,15 +42,6 @@ tabs:
             label: Styled Title
             type: text
             required: true
-
-          description:
-            label: Description
-            type: textarea
-            size: medium
-            buttons:
-              - bold
-              - italic
-              - link
 
       - width: 1/2
         fields:
@@ -71,3 +69,76 @@ tabs:
               - Front-end Development
               - Back-end Development
               - Database Development
+
+      - width: 1
+        fields:
+          description:
+            label: Description
+            type: textarea
+            size: medium
+            buttons:
+              - bold
+              - italic
+              - link
+
+
+      - width: 1/2
+        fields:
+          toolsHeader:
+            type: headline
+            label: Platform Build - Tools Used
+          toolsSubtitle:
+            label: Platform Build Subtitle
+            type: text
+            placeholder: Laravel MVC architectuur
+
+          toolsSubtitleDescription:
+            label: Platform Build Description
+            type: textarea
+            size: medium
+            placeholder: I used Laravel's MVC architecture...
+
+          tools:
+            label: Project Tools
+            type: structure
+            fields:
+              title:
+                label: Tool Name
+                type: text
+                placeholder: Laravel
+
+              description:
+                label: Tool Description
+                type: textarea
+                placeholder: Backend framework
+
+      - width: 1/2
+        fields:
+          otherToolsHeader:
+            type: headline
+            label: Other Tools
+
+          otherToolsSubtitle:
+            label: Other Tools Subtitle
+            type: text
+            placeholder: Additional tools & technologies
+
+          otherToolsDescription:
+            label: Other Tools Description
+            type: textarea
+            size: medium
+            placeholder: Additional tools description...
+
+          otherTools:
+            label: Other Tools
+            type: structure
+            fields:
+              title:
+                label: Tool Name
+                type: text
+                placeholder: Photoshop
+
+              description:
+                label: Tool Description
+                type: textarea
+                placeholder: Additional tool description

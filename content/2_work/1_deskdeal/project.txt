@@ -1,0 +1,171 @@
+Title: DeskDeal
+
+----
+
+Subtitle: Full-stack web application
+
+----
+
+Subtitleicon: - file://c6pkjkajorxo2nkx
+
+----
+
+Title1: Desk
+
+----
+
+Title-styled: Deal
+
+----
+
+Projecttype: Full-stack web application
+
+----
+
+Period: 2025-2026
+
+----
+
+Programme: Bacherlor project
+
+----
+
+Myrole: UI Design, UX Design, Front-end Development, Back-end Development, Database Development
+
+----
+
+Description:
+
+DeskDeal is an online marketplace where companies offer their surplus office
+furniture to startups and other businesses. I built the platform entirely on my
+own — from the first structure and wireframes to the technical
+implementation of every feature.
+
+----
+
+Toolssubtitle: Laravel MVC architecture
+
+----
+
+Toolssubtitledescription:
+
+I used Laravel's standard MVC structure to keep the code clear and maintainable, with Laravel routing
+connecting pages and features.
+
+----
+
+Tools:
+
+- 
+  title: 'Laravel '
+  description: 'Back-end framework & MVC architecture'
+- 
+  title: PHP
+  description: Server-side language
+- 
+  title: 'MySQL '
+  description: Relational database
+- 
+  title: JavaScript
+  description: Interactive features
+- 
+  title: SCSS
+  description: Structured styling
+- 
+  title: Tailwind CSS
+  description: Utility-first CSS framework
+- 
+  title: Vite
+  description: 'Build tool for CSS & JavaScript'
+
+----
+
+Othertoolssubtitle: 
+
+----
+
+Othertoolsdescription: 
+
+----
+
+Othertools:
+
+- 
+  title: Model
+  description: |
+    Manages data and communication with the
+    database.
+- 
+  title: View
+  description: >
+    Contains the pages and user interface
+    (Blade).
+- 
+  title: Controller
+  description: >
+    Handles the logic and connects models to
+    views.
+
+----
+
+Projecttitle: DeskDeal
+
+----
+
+Projectcategory: project category
+
+----
+
+Projectdescription: For my bachelor project, I developed DeskDeal, an online marketplace where companies can offer surplus office furniture to startups, giving furniture a second life while promoting sustainability.
+
+----
+
+Projectnumber: 1
+
+----
+
+Projectyear: 2020
+
+----
+
+Cover: - file://0i3n5fr5cfdbox27
+
+----
+
+Projecturl: 
+
+----
+
+Contentblocks: 
+
+----
+
+Year: 
+
+----
+
+Role: 
+
+----
+
+Technologies: 
+
+----
+
+Uuid: tcb7nru0p6jfqady
+
+----
+
+Button1text: 
+
+----
+
+Button1link: 
+
+----
+
+Button2text: 
+
+----
+
+Button2link: 

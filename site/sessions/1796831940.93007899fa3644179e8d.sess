@@ -1,2 +1,0 @@
-5e673168346a9d1e25a3b4a9df89eb3e37c4d80ebac5305184a019b0ba6758fc
-a:7:{s:9:"startTime";i:1796820922;s:10:"expiryTime";i:1796831940;s:8:"duration";i:7200;s:7:"timeout";i:1800;s:12:"lastActivity";i:1796826711;s:9:"renewable";b:1;s:4:"data";a:3:{s:10:"kirby.csrf";s:64:"2462f19654328bd02bd70471290a8672a32eae703732d9e58a7bbc5da8e0a3cb";s:12:"kirby.userId";s:8:"e9hiVpeS";s:20:"kirby.loginTimestamp";i:1796820925;}}

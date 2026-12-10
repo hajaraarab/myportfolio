@@ -1,5 +1,11 @@
 <?php snippet('header') ?>
 
+<div class="go-back">
+    <a href="<?= $page->parent()->url() ?>">
+        All projects
+    </a>
+</div>
+
 <div class="project-header">
     <div class="page-info">
         <div class="intro-subtitle">
@@ -58,6 +64,54 @@
         </div>
     </div>
 </div>
-
 </div>
+
+<div class="platform-build">
+    <div class="container">
+        <p class="subtitle">01 / Platform build</p>
+        <h2>Building the platform</h2>
+
+
+        <div class="tools">
+            <?php foreach ($page->tools()->toStructure() as $tool): ?>
+                <div class="tool-container">
+                    <p class="tool-title">
+                        <?= $tool->title()->html() ?>
+                    </p>
+
+                    <p class="tool-description">
+                        <?= $tool->description()->html() ?>
+                    </p>
+                </div>
+            <?php endforeach; ?>
+        </div>
+
+        <div class="other-tools">
+            <h2 class="tools-subtitle">
+                <?= $page->toolsSubtitle()->html() ?>
+            </h2>
+
+            <p class="tools-subtitle-description">
+                <?= $page->toolsSubtitleDescription()->html() ?>
+            </p>
+
+            <div class="tools">
+                <?php foreach ($page->otherTools()->toStructure() as $tool): ?>
+                    <div class="tool-container other">
+                        <p class="tool-title">
+                            <?= $tool->title()->html() ?>
+                        </p>
+
+                        <p class="tool-description">
+                            <?= $tool->description()->html() ?>
+                        </p>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
 <?php snippet('footer') ?>

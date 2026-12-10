@@ -107,7 +107,22 @@ p{
     font-weight: var(--font-weight-medium);
     margin: 0; 
 }
-
+.tool-title {
+    font-size: var(--font-size-h3); 
+    font-family: var(--font-logo);
+    margin: 0; 
+    font-weight: var(--font-weight-regular);
+}
+.tool-description {
+    font-size: var(--font-size-subtitle); 
+    font-family: var(--font-body);
+    margin: 0; 
+    font-weight: var(--font-weight-regular);
+    color: #F8F5EE !important; 
+}
+.tools-subtitle {
+    font-size: 22px; 
+}
 h1, h2 {
   animation: tracking-in-expand 1.5s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
 }

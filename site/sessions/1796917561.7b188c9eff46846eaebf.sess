@@ -1,0 +1,2 @@
+311b46d5313758e7cf4f9f91f9faba31108778788eb3379dde08a4e3961a856f
+a:7:{s:9:"startTime";i:1796906751;s:10:"expiryTime";i:1796917561;s:8:"duration";i:7200;s:7:"timeout";i:1800;s:12:"lastActivity";i:1796911828;s:9:"renewable";b:1;s:4:"data";a:3:{s:10:"kirby.csrf";s:64:"ab1ef858f075fad22e2591b64b1539293d970be2eb92b691213befacc4d6a3af";s:12:"kirby.userId";s:8:"e9hiVpeS";s:20:"kirby.loginTimestamp";i:1796906753;}}
